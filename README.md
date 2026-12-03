@@ -8,6 +8,15 @@ The site brings together data analytics case studies, machine-learning work, and
 
 **https://reaper-dev-newbie.github.io/carl-portfolio/**
 
+![Portfolio homepage](screenshots/01-home-desktop.png)
+
+## Quality
+
+- Lighthouse: **100** accessibility, **100** best practices, **100** SEO
+- Responsive layouts tested at 1440×900 desktop and 390×844 mobile
+- No horizontal overflow, broken links, image errors, or console errors
+- Keyboard navigation, skip link, reduced-motion support, and visible focus states
+
 ## What is inside
 
 - **About** — profile, section, and approach to analysis

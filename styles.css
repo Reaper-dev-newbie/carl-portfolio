@@ -1480,56 +1480,34 @@ body.pointer-active .cursor-glow {
 /* ---------- Skills ---------- */
 
 .skills {
-  background: var(--cream);
-  color: var(--dark);
-}
-
-.skills .section-index {
-  color: var(--dark-soft);
-}
-
-.skills .section-index span {
-  border-color: var(--dark-line);
-  color: var(--green);
-}
-
-.skills .section-heading h2 {
-  color: var(--dark);
-}
-
-.skills .section-heading h2 em {
-  color: var(--green);
-}
-
-.skills .section-note {
-  color: var(--dark-soft);
+  background: linear-gradient(180deg, var(--bg) 0%, #0a1017 100%);
 }
 
 .skill-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  border-top: 1px solid var(--dark-line);
-  border-left: 1px solid var(--dark-line);
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
 }
 
 .skill-card {
   min-height: 300px;
   padding: clamp(26px, 3.2vw, 42px);
-  border-right: 1px solid var(--dark-line);
-  border-bottom: 1px solid var(--dark-line);
-  background: rgba(255, 255, 255, 0.16);
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.015);
   transition: background 0.35s ease;
 }
 
 .skill-card:hover {
-  background: rgba(255, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.04);
 }
 
 .skill-top {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  color: var(--dark-soft);
+  color: var(--muted);
   font: 500 0.56rem/1 var(--mono);
   letter-spacing: 0.09em;
 }
@@ -1539,9 +1517,9 @@ body.pointer-active .cursor-glow {
   width: 37px;
   height: 37px;
   place-items: center;
-  border: 1px solid var(--dark-line);
+  border: 1px solid var(--line-strong);
   border-radius: 50%;
-  color: var(--green);
+  color: var(--lime);
   font-family: var(--sans);
   font-size: 1.05rem;
   font-weight: 400;
@@ -1550,14 +1528,14 @@ body.pointer-active .cursor-glow {
 }
 
 .skill-card:hover .skill-icon {
-  border-color: var(--green);
-  background: var(--green);
-  color: var(--cream);
+  border-color: var(--lime);
+  background: var(--lime);
+  color: #10160c;
 }
 
 .skill-card h3 {
   margin-top: clamp(32px, 4.5vw, 58px);
-  color: var(--dark);
+  color: var(--ink);
   font-size: clamp(1.45rem, 2.3vw, 2rem);
   font-weight: 500;
   line-height: 1.1;
@@ -1567,7 +1545,7 @@ body.pointer-active .cursor-glow {
 .skill-card p {
   max-width: 450px;
   margin-top: 11px;
-  color: var(--dark-soft);
+  color: var(--muted);
   font-size: 0.87rem;
   line-height: 1.65;
 }
@@ -1581,9 +1559,9 @@ body.pointer-active .cursor-glow {
 
 .skill-tags li {
   padding: 5px 9px;
-  border: 1px solid var(--dark-line);
+  border: 1px solid var(--line);
   border-radius: 999px;
-  color: #343c45;
+  color: var(--ink-soft);
   font: 400 0.52rem/1.2 var(--mono);
   letter-spacing: 0.02em;
 }
@@ -1591,14 +1569,14 @@ body.pointer-active .cursor-glow {
 .process {
   margin-top: clamp(58px, 7vw, 90px);
   padding-top: 22px;
-  border-top: 1px solid var(--dark-line);
+  border-top: 1px solid var(--line);
 }
 
 .process-head {
   display: flex;
   align-items: center;
   gap: 16px;
-  color: var(--dark-soft);
+  color: var(--muted);
   font: 500 0.58rem/1 var(--mono);
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -1607,7 +1585,7 @@ body.pointer-active .cursor-glow {
 .process-line {
   flex: 1;
   height: 1px;
-  background: var(--dark-line);
+  background: var(--line);
 }
 
 .process-list {
@@ -1625,12 +1603,12 @@ body.pointer-active .cursor-glow {
 
 .process-num {
   padding-top: 2px;
-  color: var(--green);
+  color: var(--lime);
   font: 500 0.55rem/1 var(--mono);
 }
 
 .process-list h3 {
-  color: var(--dark);
+  color: var(--ink);
   font-size: 1.15rem;
   font-weight: 600;
   letter-spacing: -0.02em;
@@ -1639,7 +1617,7 @@ body.pointer-active .cursor-glow {
 .process-list p {
   max-width: 290px;
   margin-top: 5px;
-  color: var(--dark-soft);
+  color: var(--muted);
   font-size: 0.79rem;
   line-height: 1.55;
 }
